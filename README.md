@@ -1,6 +1,6 @@
 # risc-v-task
 
-The output of the code is hosted at https://ricv-ext-coverage.netlify.app.
+The output of the code is hosted at https://riscv-ext-coverage.netlify.app.
 
 ## Installation
 
