@@ -1,0 +1,362 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "label": "rv32_zk"
+    },
+    {
+      "id": 1,
+      "label": "rv32_zkn"
+    },
+    {
+      "id": 2,
+      "label": "rv32_zknd"
+    },
+    {
+      "id": 3,
+      "label": "rv32_zkne"
+    },
+    {
+      "id": 4,
+      "label": "rv64_zk"
+    },
+    {
+      "id": 5,
+      "label": "rv64_zkn"
+    },
+    {
+      "id": 6,
+      "label": "rv64_zknd"
+    },
+    {
+      "id": 7,
+      "label": "rv64_zkne"
+    },
+    {
+      "id": 8,
+      "label": "rv_zbb"
+    },
+    {
+      "id": 9,
+      "label": "rv_zbkb"
+    },
+    {
+      "id": 10,
+      "label": "rv_zk"
+    },
+    {
+      "id": 11,
+      "label": "rv_zkn"
+    },
+    {
+      "id": 12,
+      "label": "rv_zks"
+    },
+    {
+      "id": 13,
+      "label": "rv_zbc"
+    },
+    {
+      "id": 14,
+      "label": "rv_zbkc"
+    },
+    {
+      "id": 15,
+      "label": "rv64_zbkb"
+    },
+    {
+      "id": 16,
+      "label": "rv64_zks"
+    },
+    {
+      "id": 17,
+      "label": "rv64_zbb"
+    },
+    {
+      "id": 18,
+      "label": "rv_zknh"
+    },
+    {
+      "id": 19,
+      "label": "rv64_zknh"
+    },
+    {
+      "id": 20,
+      "label": "rv32_zknh"
+    },
+    {
+      "id": 21,
+      "label": "rv_zksh"
+    },
+    {
+      "id": 22,
+      "label": "rv_zksed"
+    },
+    {
+      "id": 23,
+      "label": "rv_zvkn"
+    },
+    {
+      "id": 24,
+      "label": "rv_zvkned"
+    },
+    {
+      "id": 25,
+      "label": "rv_zvbb"
+    },
+    {
+      "id": 26,
+      "label": "rv_zvks"
+    },
+    {
+      "id": 27,
+      "label": "rv_zvknha"
+    },
+    {
+      "id": 28,
+      "label": "rv_zvknhb"
+    },
+    {
+      "id": 29,
+      "label": "rv_zvksh"
+    },
+    {
+      "id": 30,
+      "label": "rv_zvksed"
+    },
+    {
+      "id": 31,
+      "label": "rv_zbkx"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 8,
+      "to": 12
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 9,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 10
+    },
+    {
+      "from": 13,
+      "to": 11
+    },
+    {
+      "from": 13,
+      "to": 12
+    },
+    {
+      "from": 14,
+      "to": 10
+    },
+    {
+      "from": 14,
+      "to": 11
+    },
+    {
+      "from": 14,
+      "to": 12
+    },
+    {
+      "from": 15,
+      "to": 4
+    },
+    {
+      "from": 15,
+      "to": 5
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 4,
+      "to": 16
+    },
+    {
+      "from": 5,
+      "to": 16
+    },
+    {
+      "from": 17,
+      "to": 15
+    },
+    {
+      "from": 17,
+      "to": 4
+    },
+    {
+      "from": 17,
+      "to": 5
+    },
+    {
+      "from": 17,
+      "to": 16
+    },
+    {
+      "from": 10,
+      "to": 18
+    },
+    {
+      "from": 11,
+      "to": 18
+    },
+    {
+      "from": 4,
+      "to": 19
+    },
+    {
+      "from": 5,
+      "to": 19
+    },
+    {
+      "from": 0,
+      "to": 20
+    },
+    {
+      "from": 1,
+      "to": 20
+    },
+    {
+      "from": 12,
+      "to": 21
+    },
+    {
+      "from": 12,
+      "to": 22
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 25,
+      "to": 23
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 23,
+      "to": 26
+    },
+    {
+      "from": 23,
+      "to": 27
+    },
+    {
+      "from": 23,
+      "to": 28
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 26,
+      "to": 29
+    },
+    {
+      "from": 26,
+      "to": 30
+    },
+    {
+      "from": 31,
+      "to": 10
+    },
+    {
+      "from": 31,
+      "to": 11
+    },
+    {
+      "from": 31,
+      "to": 12
+    }
+  ]
+}

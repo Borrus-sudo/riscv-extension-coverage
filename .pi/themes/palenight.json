@@ -1,0 +1,81 @@
+{
+    "$schema": "https://raw.githubusercontent.com/earendil-works/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+    "name": "palenight",
+    "vars": {
+        "bg": "#292D3E",
+        "surface": "#232634",
+        "fg": "#c3cbe6",
+        "blue": "#82AAFF",
+        "cyan": "#89DDFF",
+        "purple": "#C792EA",
+        "magenta": "#FF5370",
+        "orange": "#FF9E64",
+        "yellow": "#FFCC66",
+        "green": "#C3E88D",
+        "muted": "#6F7387"
+    },
+    "colors": {
+        "accent": "blue",
+        "border": "#2a2f3f",
+        "borderAccent": "purple",
+        "borderMuted": "muted",
+        "success": "green",
+        "error": "magenta",
+        "warning": "yellow",
+        "muted": "muted",
+        "dim": 240,
+        "text": "fg",
+        "thinkingText": "muted",
+
+        "selectedBg": "#32364a",
+        "userMessageBg": "#262933",
+        "userMessageText": "fg",
+        "customMessageBg": "surface",
+        "customMessageText": "fg",
+        "customMessageLabel": "purple",
+        "toolPendingBg": "#2a2f3f",
+        "toolSuccessBg": "#27382a",
+        "toolErrorBg": "#3a2528",
+        "toolTitle": "blue",
+        "toolOutput": "fg",
+
+        "mdHeading": "purple",
+        "mdLink": "blue",
+        "mdLinkUrl": "cyan",
+        "mdCode": "cyan",
+        "mdCodeBlock": "surface",
+        "mdCodeBlockBorder": "muted",
+        "mdQuote": "muted",
+        "mdQuoteBorder": "muted",
+        "mdHr": "muted",
+        "mdListBullet": "cyan",
+
+        "toolDiffAdded": "green",
+        "toolDiffRemoved": "magenta",
+        "toolDiffContext": "muted",
+
+        "syntaxComment": "muted",
+        "syntaxKeyword": "purple",
+        "syntaxFunction": "blue",
+        "syntaxVariable": "orange",
+        "syntaxString": "green",
+        "syntaxNumber": "orange",
+        "syntaxType": "purple",
+        "syntaxOperator": "blue",
+        "syntaxPunctuation": "muted",
+
+        "thinkingOff": "muted",
+        "thinkingMinimal": "blue",
+        "thinkingLow": "purple",
+        "thinkingMedium": "cyan",
+        "thinkingHigh": "orange",
+        "thinkingXhigh": "magenta",
+
+        "bashMode": "orange"
+    },
+    "export": {
+        "pageBg": "#222430",
+        "cardBg": "#232634",
+        "infoBg": "#3b2f4a"
+    }
+}

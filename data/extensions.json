@@ -1,0 +1,1231 @@
+[
+  {
+    "name": "rv_i",
+    "length": 37,
+    "instructions": [
+      "add",
+      "addi",
+      "and",
+      "andi",
+      "auipc",
+      "beq",
+      "bge",
+      "bgeu",
+      "blt",
+      "bltu"
+    ]
+  },
+  {
+    "name": "rv64_zba",
+    "length": 5,
+    "instructions": [
+      "add_uw",
+      "sh1add_uw",
+      "sh2add_uw",
+      "sh3add_uw",
+      "slli_uw"
+    ]
+  },
+  {
+    "name": "rv64_i",
+    "length": 15,
+    "instructions": [
+      "addiw",
+      "addw",
+      "ld",
+      "lwu",
+      "sd",
+      "slli",
+      "slliw",
+      "sllw",
+      "srai",
+      "sraiw"
+    ]
+  },
+  {
+    "name": "rv32_zknd",
+    "length": 2,
+    "instructions": [
+      "aes32dsi",
+      "aes32dsmi"
+    ]
+  },
+  {
+    "name": "rv32_zk",
+    "length": 10,
+    "instructions": [
+      "aes32dsi",
+      "aes32dsmi",
+      "aes32esi",
+      "aes32esmi",
+      "sha512sig0h",
+      "sha512sig0l",
+      "sha512sig1h",
+      "sha512sig1l",
+      "sha512sum0r",
+      "sha512sum1r"
+    ]
+  },
+  {
+    "name": "rv32_zkn",
+    "length": 10,
+    "instructions": [
+      "aes32dsi",
+      "aes32dsmi",
+      "aes32esi",
+      "aes32esmi",
+      "sha512sig0h",
+      "sha512sig0l",
+      "sha512sig1h",
+      "sha512sig1l",
+      "sha512sum0r",
+      "sha512sum1r"
+    ]
+  },
+  {
+    "name": "rv32_zkne",
+    "length": 2,
+    "instructions": [
+      "aes32esi",
+      "aes32esmi"
+    ]
+  },
+  {
+    "name": "rv64_zknd",
+    "length": 5,
+    "instructions": [
+      "aes64ds",
+      "aes64dsm",
+      "aes64im",
+      "aes64ks1i",
+      "aes64ks2"
+    ]
+  },
+  {
+    "name": "rv64_zkn",
+    "length": 16,
+    "instructions": [
+      "aes64ds",
+      "aes64dsm",
+      "aes64es",
+      "aes64esm",
+      "aes64im",
+      "aes64ks1i",
+      "aes64ks2",
+      "packw",
+      "rolw",
+      "rori"
+    ]
+  },
+  {
+    "name": "rv64_zk",
+    "length": 16,
+    "instructions": [
+      "aes64ds",
+      "aes64dsm",
+      "aes64es",
+      "aes64esm",
+      "aes64im",
+      "aes64ks1i",
+      "aes64ks2",
+      "packw",
+      "rolw",
+      "rori"
+    ]
+  },
+  {
+    "name": "rv64_zkne",
+    "length": 4,
+    "instructions": [
+      "aes64es",
+      "aes64esm",
+      "aes64ks1i",
+      "aes64ks2"
+    ]
+  },
+  {
+    "name": "rv_zabha",
+    "length": 18,
+    "instructions": [
+      "amoadd_b",
+      "amoadd_h",
+      "amoand_b",
+      "amoand_h",
+      "amomax_b",
+      "amomax_h",
+      "amomaxu_b",
+      "amomaxu_h",
+      "amomin_b",
+      "amomin_h"
+    ]
+  },
+  {
+    "name": "rv64_a",
+    "length": 11,
+    "instructions": [
+      "amoadd_d",
+      "amoand_d",
+      "amomax_d",
+      "amomaxu_d",
+      "amomin_d",
+      "amominu_d",
+      "amoor_d",
+      "amoswap_d",
+      "amoxor_d",
+      "lr_d"
+    ]
+  },
+  {
+    "name": "rv_a",
+    "length": 11,
+    "instructions": [
+      "amoadd_w",
+      "amoand_w",
+      "amomax_w",
+      "amomaxu_w",
+      "amomin_w",
+      "amominu_w",
+      "amoor_w",
+      "amoswap_w",
+      "amoxor_w",
+      "lr_w"
+    ]
+  },
+  {
+    "name": "rv_zabha_zacas",
+    "length": 2,
+    "instructions": [
+      "amocas_b",
+      "amocas_h"
+    ]
+  },
+  {
+    "name": "rv_zacas",
+    "length": 2,
+    "instructions": [
+      "amocas_d",
+      "amocas_w"
+    ]
+  },
+  {
+    "name": "rv64_zacas",
+    "length": 1,
+    "instructions": [
+      "amocas_q"
+    ]
+  },
+  {
+    "name": "rv_zbb",
+    "length": 17,
+    "instructions": [
+      "andn",
+      "zext_h",
+      "clz",
+      "cpop",
+      "ctz",
+      "max",
+      "maxu",
+      "min",
+      "minu",
+      "orn"
+    ]
+  },
+  {
+    "name": "rv_zkn",
+    "length": 15,
+    "instructions": [
+      "andn",
+      "clmul",
+      "clmulh",
+      "orn",
+      "pack",
+      "packh",
+      "rol",
+      "ror",
+      "sha256sig0",
+      "sha256sig1"
+    ]
+  },
+  {
+    "name": "rv_zks",
+    "length": 15,
+    "instructions": [
+      "andn",
+      "clmul",
+      "clmulh",
+      "orn",
+      "pack",
+      "packh",
+      "rol",
+      "ror",
+      "sm3p0",
+      "sm3p1"
+    ]
+  },
+  {
+    "name": "rv_zk",
+    "length": 15,
+    "instructions": [
+      "andn",
+      "clmul",
+      "clmulh",
+      "orn",
+      "pack",
+      "packh",
+      "rol",
+      "ror",
+      "sha256sig0",
+      "sha256sig1"
+    ]
+  },
+  {
+    "name": "rv_zbkb",
+    "length": 7,
+    "instructions": [
+      "andn",
+      "orn",
+      "pack",
+      "packh",
+      "rol",
+      "ror",
+      "xnor"
+    ]
+  },
+  {
+    "name": "rv_zbs",
+    "length": 4,
+    "instructions": [
+      "bclr",
+      "bext",
+      "binv",
+      "bset"
+    ]
+  },
+  {
+    "name": "rv64_zbs",
+    "length": 4,
+    "instructions": [
+      "bclri",
+      "bexti",
+      "binvi",
+      "bseti"
+    ]
+  },
+  {
+    "name": "rv_zibi",
+    "length": 2,
+    "instructions": [
+      "beqi",
+      "bnei"
+    ]
+  },
+  {
+    "name": "rv_c",
+    "length": 23,
+    "instructions": [
+      "c_add",
+      "c_addi",
+      "c_addi16sp",
+      "c_addi4spn",
+      "c_and",
+      "c_andi",
+      "c_beqz",
+      "c_bnez",
+      "c_ebreak",
+      "c_j"
+    ]
+  },
+  {
+    "name": "rv64_c",
+    "length": 10,
+    "instructions": [
+      "c_addiw",
+      "c_addw",
+      "c_ld",
+      "c_ldsp",
+      "c_sd",
+      "c_sdsp",
+      "c_slli",
+      "c_srai",
+      "c_srli",
+      "c_subw"
+    ]
+  },
+  {
+    "name": "rv_c_d",
+    "length": 4,
+    "instructions": [
+      "c_fld",
+      "c_fldsp",
+      "c_fsd",
+      "c_fsdsp"
+    ]
+  },
+  {
+    "name": "rv32_c_f",
+    "length": 4,
+    "instructions": [
+      "c_flw",
+      "c_flwsp",
+      "c_fsw",
+      "c_fswsp"
+    ]
+  },
+  {
+    "name": "rv32_c",
+    "length": 1,
+    "instructions": [
+      "c_jal"
+    ]
+  },
+  {
+    "name": "rv_zcb",
+    "length": 11,
+    "instructions": [
+      "c_lbu",
+      "c_lh",
+      "c_lhu",
+      "c_mul",
+      "c_not",
+      "c_sb",
+      "c_sext_b",
+      "c_sext_h",
+      "c_sh",
+      "c_zext_b"
+    ]
+  },
+  {
+    "name": "rv_zcmop",
+    "length": 1,
+    "instructions": [
+      "c_mop_N"
+    ]
+  },
+  {
+    "name": "rv64_zcb",
+    "length": 1,
+    "instructions": [
+      "c_zext_w"
+    ]
+  },
+  {
+    "name": "rv_zicbo",
+    "length": 4,
+    "instructions": [
+      "cbo_clean",
+      "cbo_flush",
+      "cbo_inval",
+      "cbo_zero"
+    ]
+  },
+  {
+    "name": "rv_zbc",
+    "length": 3,
+    "instructions": [
+      "clmul",
+      "clmulh",
+      "clmulr"
+    ]
+  },
+  {
+    "name": "rv_zbkc",
+    "length": 2,
+    "instructions": [
+      "clmul",
+      "clmulh"
+    ]
+  },
+  {
+    "name": "rv64_zbb",
+    "length": 9,
+    "instructions": [
+      "clzw",
+      "cpopw",
+      "ctzw",
+      "rolw",
+      "rori",
+      "roriw",
+      "rorw",
+      "sloi",
+      "sroi"
+    ]
+  },
+  {
+    "name": "rv_zcmt",
+    "length": 1,
+    "instructions": [
+      "cm_jalt"
+    ]
+  },
+  {
+    "name": "rv_zcmp",
+    "length": 6,
+    "instructions": [
+      "cm_mva01s",
+      "cm_mvsa01",
+      "cm_pop",
+      "cm_popret",
+      "cm_popretz",
+      "cm_push"
+    ]
+  },
+  {
+    "name": "rv_zicsr",
+    "length": 6,
+    "instructions": [
+      "csrrc",
+      "csrrci",
+      "csrrs",
+      "csrrsi",
+      "csrrw",
+      "csrrwi"
+    ]
+  },
+  {
+    "name": "rv_zkr",
+    "length": 1,
+    "instructions": [
+      "csrrand"
+    ]
+  },
+  {
+    "name": "rv64_zkr",
+    "length": 1,
+    "instructions": [
+      "csrrand64"
+    ]
+  },
+  {
+    "name": "rv_zicond",
+    "length": 2,
+    "instructions": [
+      "czero_eqz",
+      "czero_nez"
+    ]
+  },
+  {
+    "name": "rv_m",
+    "length": 8,
+    "instructions": [
+      "div",
+      "divu",
+      "mul",
+      "mulh",
+      "mulhsu",
+      "mulhu",
+      "rem",
+      "remu"
+    ]
+  },
+  {
+    "name": "rv64_m",
+    "length": 5,
+    "instructions": [
+      "divuw",
+      "divw",
+      "mulw",
+      "remuw",
+      "remw"
+    ]
+  },
+  {
+    "name": "rv_sdext",
+    "length": 1,
+    "instructions": [
+      "dret"
+    ]
+  },
+  {
+    "name": "rv_d",
+    "length": 26,
+    "instructions": [
+      "fadd_d",
+      "fclass_d",
+      "fcvt_d_s",
+      "fcvt_d_w",
+      "fcvt_d_wu",
+      "fcvt_s_d",
+      "fcvt_w_d",
+      "fcvt_wu_d",
+      "fdiv_d",
+      "feq_d"
+    ]
+  },
+  {
+    "name": "rv_zfh",
+    "length": 22,
+    "instructions": [
+      "fadd_h",
+      "fclass_h",
+      "fcvt_h_w",
+      "fcvt_h_wu",
+      "fcvt_w_h",
+      "fcvt_wu_h",
+      "fdiv_h",
+      "feq_h",
+      "fle_h",
+      "flt_h"
+    ]
+  },
+  {
+    "name": "rv_q",
+    "length": 30,
+    "instructions": [
+      "fadd_q",
+      "fclass_q",
+      "fcvt_d_q",
+      "fcvt_q_d",
+      "fcvt_q_s",
+      "fcvt_q_w",
+      "fcvt_q_wu",
+      "fcvt_s_q",
+      "fcvt_w_q",
+      "fcvt_wu_q"
+    ]
+  },
+  {
+    "name": "rv_f",
+    "length": 26,
+    "instructions": [
+      "fadd_s",
+      "fclass_s",
+      "fcvt_s_w",
+      "fcvt_s_wu",
+      "fcvt_w_s",
+      "fcvt_wu_s",
+      "fdiv_s",
+      "feq_s",
+      "fle_s",
+      "flt_s"
+    ]
+  },
+  {
+    "name": "rv_zfbfmin",
+    "length": 2,
+    "instructions": [
+      "fcvt_bf16_s",
+      "fcvt_s_bf16"
+    ]
+  },
+  {
+    "name": "rv_d_zfhmin",
+    "length": 2,
+    "instructions": [
+      "fcvt_d_h",
+      "fcvt_h_d"
+    ]
+  },
+  {
+    "name": "rv64_d",
+    "length": 6,
+    "instructions": [
+      "fcvt_d_l",
+      "fcvt_d_lu",
+      "fcvt_l_d",
+      "fcvt_lu_d",
+      "fmv_d_x",
+      "fmv_x_d"
+    ]
+  },
+  {
+    "name": "rv64_zfh",
+    "length": 4,
+    "instructions": [
+      "fcvt_h_l",
+      "fcvt_h_lu",
+      "fcvt_l_h",
+      "fcvt_lu_h"
+    ]
+  },
+  {
+    "name": "rv_q_zfhmin",
+    "length": 2,
+    "instructions": [
+      "fcvt_h_q",
+      "fcvt_q_h"
+    ]
+  },
+  {
+    "name": "rv_zfhmin",
+    "length": 6,
+    "instructions": [
+      "fcvt_h_s",
+      "fcvt_s_h",
+      "flh",
+      "fmv_h_x",
+      "fmv_x_h",
+      "fsh"
+    ]
+  },
+  {
+    "name": "rv64_q",
+    "length": 4,
+    "instructions": [
+      "fcvt_l_q",
+      "fcvt_lu_q",
+      "fcvt_q_l",
+      "fcvt_q_lu"
+    ]
+  },
+  {
+    "name": "rv64_f",
+    "length": 4,
+    "instructions": [
+      "fcvt_l_s",
+      "fcvt_lu_s",
+      "fcvt_s_l",
+      "fcvt_s_lu"
+    ]
+  },
+  {
+    "name": "rv_d_zfa",
+    "length": 8,
+    "instructions": [
+      "fcvtmod_w_d",
+      "fleq_d",
+      "fli_d",
+      "fltq_d",
+      "fmaxm_d",
+      "fminm_d",
+      "fround_d",
+      "froundnx_d"
+    ]
+  },
+  {
+    "name": "rv_zifencei",
+    "length": 1,
+    "instructions": [
+      "fence_i"
+    ]
+  },
+  {
+    "name": "rv_zfh_zfa",
+    "length": 7,
+    "instructions": [
+      "fleq_h",
+      "fli_h",
+      "fltq_h",
+      "fmaxm_h",
+      "fminm_h",
+      "fround_h",
+      "froundnx_h"
+    ]
+  },
+  {
+    "name": "rv_q_zfa",
+    "length": 7,
+    "instructions": [
+      "fleq_q",
+      "fli_q",
+      "fltq_q",
+      "fmaxm_q",
+      "fminm_q",
+      "fround_q",
+      "froundnx_q"
+    ]
+  },
+  {
+    "name": "rv_f_zfa",
+    "length": 7,
+    "instructions": [
+      "fleq_s",
+      "fli_s",
+      "fltq_s",
+      "fmaxm_s",
+      "fminm_s",
+      "fround_s",
+      "froundnx_s"
+    ]
+  },
+  {
+    "name": "rv32_d_zfa",
+    "length": 2,
+    "instructions": [
+      "fmvh_x_d",
+      "fmvp_d_x"
+    ]
+  },
+  {
+    "name": "rv64_q_zfa",
+    "length": 2,
+    "instructions": [
+      "fmvh_x_q",
+      "fmvp_q_x"
+    ]
+  },
+  {
+    "name": "rv64_zbp",
+    "length": 5,
+    "instructions": [
+      "gorci",
+      "grevi",
+      "shfli",
+      "unshfli",
+      "xperm32"
+    ]
+  },
+  {
+    "name": "rv_h",
+    "length": 13,
+    "instructions": [
+      "hfence_gvma",
+      "hfence_vvma",
+      "hlv_b",
+      "hlv_bu",
+      "hlv_h",
+      "hlv_hu",
+      "hlv_w",
+      "hlvx_hu",
+      "hlvx_wu",
+      "hret"
+    ]
+  },
+  {
+    "name": "rv_svinval_h",
+    "length": 2,
+    "instructions": [
+      "hinval_gvma",
+      "hinval_vvma"
+    ]
+  },
+  {
+    "name": "rv64_h",
+    "length": 3,
+    "instructions": [
+      "hlv_d",
+      "hlv_wu",
+      "hsv_d"
+    ]
+  },
+  {
+    "name": "rv_zalasr",
+    "length": 8,
+    "instructions": [
+      "lb_aq",
+      "ld_aq",
+      "lh_aq",
+      "lw_aq",
+      "sb_rl",
+      "sd_rl",
+      "sh_rl",
+      "sw_rl"
+    ]
+  },
+  {
+    "name": "rv_smrnmi",
+    "length": 1,
+    "instructions": [
+      "mnret"
+    ]
+  },
+  {
+    "name": "rv_zimop",
+    "length": 2,
+    "instructions": [
+      "mop_r_N",
+      "mop_rr_N"
+    ]
+  },
+  {
+    "name": "rv_system",
+    "length": 2,
+    "instructions": [
+      "mret",
+      "wfi"
+    ]
+  },
+  {
+    "name": "rv64_zbkb",
+    "length": 5,
+    "instructions": [
+      "packw",
+      "rolw",
+      "rori",
+      "roriw",
+      "rorw"
+    ]
+  },
+  {
+    "name": "rv64_zks",
+    "length": 5,
+    "instructions": [
+      "packw",
+      "rolw",
+      "rori",
+      "roriw",
+      "rorw"
+    ]
+  },
+  {
+    "name": "rv_ssctr",
+    "length": 1,
+    "instructions": [
+      "sctrclr"
+    ]
+  },
+  {
+    "name": "rv_svinval",
+    "length": 3,
+    "instructions": [
+      "sfence_inval_ir",
+      "sfence_w_inval",
+      "sinval_vma"
+    ]
+  },
+  {
+    "name": "rv_s",
+    "length": 2,
+    "instructions": [
+      "sfence_vma",
+      "sret"
+    ]
+  },
+  {
+    "name": "rv_zba",
+    "length": 3,
+    "instructions": [
+      "sh1add",
+      "sh2add",
+      "sh3add"
+    ]
+  },
+  {
+    "name": "rv_zknh",
+    "length": 4,
+    "instructions": [
+      "sha256sig0",
+      "sha256sig1",
+      "sha256sum0",
+      "sha256sum1"
+    ]
+  },
+  {
+    "name": "rv64_zknh",
+    "length": 4,
+    "instructions": [
+      "sha512sig0",
+      "sha512sig1",
+      "sha512sum0",
+      "sha512sum1"
+    ]
+  },
+  {
+    "name": "rv32_zknh",
+    "length": 6,
+    "instructions": [
+      "sha512sig0h",
+      "sha512sig0l",
+      "sha512sig1h",
+      "sha512sig1l",
+      "sha512sum0r",
+      "sha512sum1r"
+    ]
+  },
+  {
+    "name": "rv_zksh",
+    "length": 2,
+    "instructions": [
+      "sm3p0",
+      "sm3p1"
+    ]
+  },
+  {
+    "name": "rv_zksed",
+    "length": 2,
+    "instructions": [
+      "sm4ed",
+      "sm4ks"
+    ]
+  },
+  {
+    "name": "rv_zicfiss",
+    "length": 2,
+    "instructions": [
+      "ssamoswap_d",
+      "ssamoswap_w"
+    ]
+  },
+  {
+    "name": "rv_u",
+    "length": 1,
+    "instructions": [
+      "uret"
+    ]
+  },
+  {
+    "name": "rv_v",
+    "length": 627,
+    "instructions": [
+      "vaadd_vv",
+      "vaadd_vx",
+      "vaaddu_vv",
+      "vaaddu_vx",
+      "vadc_vim",
+      "vadc_vvm",
+      "vadc_vxm",
+      "vadd_vi",
+      "vadd_vv",
+      "vadd_vx"
+    ]
+  },
+  {
+    "name": "rv_zvabd",
+    "length": 5,
+    "instructions": [
+      "vabd_vv",
+      "vabdu_vv",
+      "vabs_v",
+      "vwabda_vv",
+      "vwabdau_vv"
+    ]
+  },
+  {
+    "name": "rv_zvkned",
+    "length": 11,
+    "instructions": [
+      "vaesdf_vs",
+      "vaesdf_vv",
+      "vaesdm_vs",
+      "vaesdm_vv",
+      "vaesef_vs",
+      "vaesef_vv",
+      "vaesem_vs",
+      "vaesem_vv",
+      "vaeskf1_vi",
+      "vaeskf2_vi"
+    ]
+  },
+  {
+    "name": "rv_zvkn",
+    "length": 23,
+    "instructions": [
+      "vaesdf_vs",
+      "vaesdf_vv",
+      "vaesdm_vs",
+      "vaesdm_vv",
+      "vaesef_vs",
+      "vaesef_vv",
+      "vaesem_vs",
+      "vaesem_vv",
+      "vaeskf1_vi",
+      "vaeskf2_vi"
+    ]
+  },
+  {
+    "name": "rv_zvbb",
+    "length": 16,
+    "instructions": [
+      "vandn_vv",
+      "vandn_vx",
+      "vbrev8_v",
+      "vbrev_v",
+      "vclz_v",
+      "vcpop_v",
+      "vctz_v",
+      "vrev8_v",
+      "vrol_vv",
+      "vrol_vx"
+    ]
+  },
+  {
+    "name": "rv_zvks",
+    "length": 14,
+    "instructions": [
+      "vandn_vv",
+      "vandn_vx",
+      "vbrev8_v",
+      "vrev8_v",
+      "vrol_vv",
+      "vrol_vx",
+      "vror_vi",
+      "vror_vv",
+      "vror_vx",
+      "vsm3c_vi"
+    ]
+  },
+  {
+    "name": "rv_zvbc",
+    "length": 4,
+    "instructions": [
+      "vclmul_vv",
+      "vclmul_vx",
+      "vclmulh_vv",
+      "vclmulh_vx"
+    ]
+  },
+  {
+    "name": "rv_zvfbdot32f",
+    "length": 1,
+    "instructions": [
+      "vfbdot_vv"
+    ]
+  },
+  {
+    "name": "rv_zvfofp4min",
+    "length": 1,
+    "instructions": [
+      "vfext_vf2"
+    ]
+  },
+  {
+    "name": "rv_zvfofp8min",
+    "length": 3,
+    "instructions": [
+      "vfncvt_f_f_q",
+      "vfncvt_sat_f_f_q",
+      "vfncvtbf16_sat_f_f_w"
+    ]
+  },
+  {
+    "name": "rv_zvfbfmin",
+    "length": 2,
+    "instructions": [
+      "vfncvtbf16_f_f_w",
+      "vfwcvtbf16_f_f_v"
+    ]
+  },
+  {
+    "name": "rv_zvfqbdot8f",
+    "length": 2,
+    "instructions": [
+      "vfqbdot_alt_vv",
+      "vfqbdot_vv"
+    ]
+  },
+  {
+    "name": "rv_zvfqldot8f",
+    "length": 2,
+    "instructions": [
+      "vfqldot_alt_vv",
+      "vfqldot_vv"
+    ]
+  },
+  {
+    "name": "rv_zvfwbdot16bf",
+    "length": 1,
+    "instructions": [
+      "vfwbdot_vv"
+    ]
+  },
+  {
+    "name": "rv_zvfwldot16bf",
+    "length": 1,
+    "instructions": [
+      "vfwldot_vv"
+    ]
+  },
+  {
+    "name": "rv_zvfbfwma",
+    "length": 2,
+    "instructions": [
+      "vfwmaccbf16_vf",
+      "vfwmaccbf16_vv"
+    ]
+  },
+  {
+    "name": "rv_zvkg",
+    "length": 2,
+    "instructions": [
+      "vghsh_vv",
+      "vgmul_vv"
+    ]
+  },
+  {
+    "name": "rv_zvzip",
+    "length": 5,
+    "instructions": [
+      "vpaire_vv",
+      "vpairo_vv",
+      "vunzipe_v",
+      "vunzipo_v",
+      "vzip_vv"
+    ]
+  },
+  {
+    "name": "rv_zvqbdot8i",
+    "length": 2,
+    "instructions": [
+      "vqbdots_vv",
+      "vqbdotu_vv"
+    ]
+  },
+  {
+    "name": "rv_zvqdotq",
+    "length": 7,
+    "instructions": [
+      "vqdot_vv",
+      "vqdot_vx",
+      "vqdotsu_vv",
+      "vqdotsu_vx",
+      "vqdotu_vv",
+      "vqdotu_vx",
+      "vqdotus_vx"
+    ]
+  },
+  {
+    "name": "rv_zvqldot8i",
+    "length": 2,
+    "instructions": [
+      "vqldots_vv",
+      "vqldotu_vv"
+    ]
+  },
+  {
+    "name": "rv_zvknha",
+    "length": 3,
+    "instructions": [
+      "vsha2ch_vv",
+      "vsha2cl_vv",
+      "vsha2ms_vv"
+    ]
+  },
+  {
+    "name": "rv_zvknhb",
+    "length": 3,
+    "instructions": [
+      "vsha2ch_vv",
+      "vsha2cl_vv",
+      "vsha2ms_vv"
+    ]
+  },
+  {
+    "name": "rv_zvksh",
+    "length": 2,
+    "instructions": [
+      "vsm3c_vi",
+      "vsm3me_vv"
+    ]
+  },
+  {
+    "name": "rv_zvksed",
+    "length": 3,
+    "instructions": [
+      "vsm4k_vi",
+      "vsm4r_vs",
+      "vsm4r_vv"
+    ]
+  },
+  {
+    "name": "rv_zawrs",
+    "length": 2,
+    "instructions": [
+      "wrs_nto",
+      "wrs_sto"
+    ]
+  },
+  {
+    "name": "rv_zbp",
+    "length": 1,
+    "instructions": [
+      "xperm16"
+    ]
+  },
+  {
+    "name": "rv_zbkx",
+    "length": 2,
+    "instructions": [
+      "xperm4",
+      "xperm8"
+    ]
+  }
+]

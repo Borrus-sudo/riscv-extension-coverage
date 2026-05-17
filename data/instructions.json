@@ -1,0 +1,595 @@
+[
+  {
+    "name": "aes32dsi",
+    "extensions": [
+      "rv32_zknd",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "aes32dsmi",
+    "extensions": [
+      "rv32_zknd",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "aes32esi",
+    "extensions": [
+      "rv32_zkne",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "aes32esmi",
+    "extensions": [
+      "rv32_zkne",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "aes64ds",
+    "extensions": [
+      "rv64_zknd",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "aes64dsm",
+    "extensions": [
+      "rv64_zknd",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "aes64es",
+    "extensions": [
+      "rv64_zkne",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "aes64esm",
+    "extensions": [
+      "rv64_zkne",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "aes64im",
+    "extensions": [
+      "rv64_zknd",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "aes64ks1i",
+    "extensions": [
+      "rv64_zknd",
+      "rv64_zkn",
+      "rv64_zkne",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "aes64ks2",
+    "extensions": [
+      "rv64_zknd",
+      "rv64_zkn",
+      "rv64_zkne",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "andn",
+    "extensions": [
+      "rv_zbb",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk",
+      "rv_zbkb"
+    ]
+  },
+  {
+    "name": "clmul",
+    "extensions": [
+      "rv_zbc",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk",
+      "rv_zbkc"
+    ]
+  },
+  {
+    "name": "clmulh",
+    "extensions": [
+      "rv_zbc",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk",
+      "rv_zbkc"
+    ]
+  },
+  {
+    "name": "orn",
+    "extensions": [
+      "rv_zbb",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk",
+      "rv_zbkb"
+    ]
+  },
+  {
+    "name": "pack",
+    "extensions": [
+      "rv_zbkb",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk"
+    ]
+  },
+  {
+    "name": "packh",
+    "extensions": [
+      "rv_zbkb",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk"
+    ]
+  },
+  {
+    "name": "packw",
+    "extensions": [
+      "rv64_zbkb",
+      "rv64_zks",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "rol",
+    "extensions": [
+      "rv_zbb",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk",
+      "rv_zbkb"
+    ]
+  },
+  {
+    "name": "rolw",
+    "extensions": [
+      "rv64_zbb",
+      "rv64_zks",
+      "rv64_zkn",
+      "rv64_zk",
+      "rv64_zbkb"
+    ]
+  },
+  {
+    "name": "ror",
+    "extensions": [
+      "rv_zbb",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk",
+      "rv_zbkb"
+    ]
+  },
+  {
+    "name": "rori",
+    "extensions": [
+      "rv64_zbb",
+      "rv64_zks",
+      "rv64_zkn",
+      "rv64_zk",
+      "rv64_zbkb"
+    ]
+  },
+  {
+    "name": "roriw",
+    "extensions": [
+      "rv64_zbb",
+      "rv64_zks",
+      "rv64_zkn",
+      "rv64_zk",
+      "rv64_zbkb"
+    ]
+  },
+  {
+    "name": "rorw",
+    "extensions": [
+      "rv64_zbb",
+      "rv64_zks",
+      "rv64_zkn",
+      "rv64_zk",
+      "rv64_zbkb"
+    ]
+  },
+  {
+    "name": "sha256sig0",
+    "extensions": [
+      "rv_zknh",
+      "rv_zkn",
+      "rv_zk"
+    ]
+  },
+  {
+    "name": "sha256sig1",
+    "extensions": [
+      "rv_zknh",
+      "rv_zkn",
+      "rv_zk"
+    ]
+  },
+  {
+    "name": "sha256sum0",
+    "extensions": [
+      "rv_zknh",
+      "rv_zkn",
+      "rv_zk"
+    ]
+  },
+  {
+    "name": "sha256sum1",
+    "extensions": [
+      "rv_zknh",
+      "rv_zkn",
+      "rv_zk"
+    ]
+  },
+  {
+    "name": "sha512sig0",
+    "extensions": [
+      "rv64_zknh",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "sha512sig0h",
+    "extensions": [
+      "rv32_zknh",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "sha512sig0l",
+    "extensions": [
+      "rv32_zknh",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "sha512sig1",
+    "extensions": [
+      "rv64_zknh",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "sha512sig1h",
+    "extensions": [
+      "rv32_zknh",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "sha512sig1l",
+    "extensions": [
+      "rv32_zknh",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "sha512sum0",
+    "extensions": [
+      "rv64_zknh",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "sha512sum0r",
+    "extensions": [
+      "rv32_zknh",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "sha512sum1",
+    "extensions": [
+      "rv64_zknh",
+      "rv64_zkn",
+      "rv64_zk"
+    ]
+  },
+  {
+    "name": "sha512sum1r",
+    "extensions": [
+      "rv32_zknh",
+      "rv32_zk",
+      "rv32_zkn"
+    ]
+  },
+  {
+    "name": "sm3p0",
+    "extensions": [
+      "rv_zksh",
+      "rv_zks"
+    ]
+  },
+  {
+    "name": "sm3p1",
+    "extensions": [
+      "rv_zksh",
+      "rv_zks"
+    ]
+  },
+  {
+    "name": "sm4ed",
+    "extensions": [
+      "rv_zksed",
+      "rv_zks"
+    ]
+  },
+  {
+    "name": "sm4ks",
+    "extensions": [
+      "rv_zksed",
+      "rv_zks"
+    ]
+  },
+  {
+    "name": "vaesdf_vs",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesdf_vv",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesdm_vs",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesdm_vv",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesef_vs",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesef_vv",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesem_vs",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesem_vv",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaeskf1_vi",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaeskf2_vi",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vaesz_vs",
+    "extensions": [
+      "rv_zvkned",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vandn_vv",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vandn_vx",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vbrev8_v",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vrev8_v",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vrol_vv",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vrol_vx",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vror_vi",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vror_vv",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vror_vx",
+    "extensions": [
+      "rv_zvbb",
+      "rv_zvks",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vsha2ch_vv",
+    "extensions": [
+      "rv_zvknha",
+      "rv_zvknhb",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vsha2cl_vv",
+    "extensions": [
+      "rv_zvknha",
+      "rv_zvknhb",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vsha2ms_vv",
+    "extensions": [
+      "rv_zvknha",
+      "rv_zvknhb",
+      "rv_zvkn"
+    ]
+  },
+  {
+    "name": "vsm3c_vi",
+    "extensions": [
+      "rv_zvksh",
+      "rv_zvks"
+    ]
+  },
+  {
+    "name": "vsm3me_vv",
+    "extensions": [
+      "rv_zvksh",
+      "rv_zvks"
+    ]
+  },
+  {
+    "name": "vsm4k_vi",
+    "extensions": [
+      "rv_zvksed",
+      "rv_zvks"
+    ]
+  },
+  {
+    "name": "vsm4r_vs",
+    "extensions": [
+      "rv_zvksed",
+      "rv_zvks"
+    ]
+  },
+  {
+    "name": "vsm4r_vv",
+    "extensions": [
+      "rv_zvksed",
+      "rv_zvks"
+    ]
+  },
+  {
+    "name": "xnor",
+    "extensions": [
+      "rv_zbb",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk",
+      "rv_zbkb"
+    ]
+  },
+  {
+    "name": "xperm4",
+    "extensions": [
+      "rv_zbkx",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk"
+    ]
+  },
+  {
+    "name": "xperm8",
+    "extensions": [
+      "rv_zbkx",
+      "rv_zkn",
+      "rv_zks",
+      "rv_zk"
+    ]
+  }
+]
