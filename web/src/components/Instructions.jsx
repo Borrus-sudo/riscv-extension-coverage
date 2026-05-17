@@ -50,9 +50,9 @@ export default function Instructions() {
 
     return (
         <section className="rounded-base border-2 border-border bg-card p-6 shadow-shadow">
-            <h2 className="text-xl font-heading">instructions</h2>
+            <h2 className="text-xl font-heading">Instructions</h2>
             <p className="mt-2 text-sm text-muted-foreground">
-                Instruction entries and the extensions that enable them.
+                Instructions present in more than one extension.
             </p>
             <div className="mt-6 text-left">
                 <Table>
@@ -86,7 +86,8 @@ export default function Instructions() {
             <div className="mt-6 space-y-3 text-sm text-muted-foreground">
                 <span className="block text-center">
                     Showing {startIndex + 1}-
-                    {Math.min(startIndex + PAGE_SIZE, rows.length)} of {rows.length}
+                    {Math.min(startIndex + PAGE_SIZE, rows.length)} of{' '}
+                    {rows.length}
                 </span>
                 <Pagination>
                     <PaginationContent>
@@ -95,7 +96,9 @@ export default function Instructions() {
                                 href="#"
                                 onClick={(event) => {
                                     event.preventDefault();
-                                    setPageIndex((prev) => Math.max(prev - 1, 0));
+                                    setPageIndex((prev) =>
+                                        Math.max(prev - 1, 0),
+                                    );
                                 }}
                                 className={
                                     pageIndex === 0
@@ -136,12 +139,14 @@ export default function Instructions() {
                                 </PaginationLink>
                             </PaginationItem>
                         ))}
-                        {visiblePages[visiblePages.length - 1] < pageCount - 2 && (
+                        {visiblePages[visiblePages.length - 1] <
+                            pageCount - 2 && (
                             <PaginationItem>
                                 <PaginationEllipsis />
                             </PaginationItem>
                         )}
-                        {visiblePages[visiblePages.length - 1] < pageCount - 1 && (
+                        {visiblePages[visiblePages.length - 1] <
+                            pageCount - 1 && (
                             <PaginationItem>
                                 <PaginationLink
                                     href="#"

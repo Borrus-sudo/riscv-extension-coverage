@@ -1,6 +1,7 @@
 type Node = { id: number; label: string };
 type Edge = { from: number; to: number };
 
+// The output is formatted as needed by viz.js in the frontend
 export function createGraph(
     instructions: { name: string; extension: string[] }[],
 ): { nodes: Node[]; edges: Edge[] } {
@@ -10,7 +11,7 @@ export function createGraph(
     const cache: Map<number, boolean> = new Map();
 
     let id = 0;
-    const max_id = 10000;
+    const max_id = 10000; // maximum upperbound of nodes
     for (const instruction of instructions) {
         instruction.extension = instruction.extension.sort((a, b) =>
             a < b ? -1 : a == b ? 0 : 1,
@@ -27,7 +28,7 @@ export function createGraph(
                 const from_id = id_map.get(instruction.extension[i])!;
                 const to_id = id_map.get(instruction.extension[j])!;
 
-                const cache_id = from_id * max_id + to_id;
+                const cache_id = from_id * max_id + to_id; // makeshift but performant hashify function
 
                 if (cache.has(cache_id)) continue;
                 edges.push({

@@ -47,9 +47,9 @@ export default function Dict() {
 
   return (
     <section className="rounded-base border-2 border-border bg-card p-6 shadow-shadow">
-      <h2 className="text-xl font-heading">extensions</h2>
+      <h2 className="text-xl font-heading">Extensions</h2>
       <p className="mt-2 text-sm text-muted-foreground">
-        Extension summary with instruction counts and the first instruction entry.
+        Extensions present in instr_dict.json!
       </p>
       <div className="mt-6 text-left">
         <Table>

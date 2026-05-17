@@ -20,10 +20,15 @@ export default function Graph() {
             autoResize: true,
             nodes: {
                 shape: 'dot',
-                size: 16,
+                size: 18,
                 font: {
-                    size: 12,
+                    size: 16,
                     face: 'Space Mono',
+                    color: '#000',
+                },
+                color: {
+                    background: '#04e17a',
+                    border: 'var(--border)',
                 },
                 borderWidth: 2,
             },
@@ -44,7 +49,11 @@ export default function Graph() {
             networkRef.current.setData(data);
             networkRef.current.setOptions(options);
         } else {
-            networkRef.current = new Network(containerRef.current, data, options);
+            networkRef.current = new Network(
+                containerRef.current,
+                data,
+                options,
+            );
         }
 
         return () => {
@@ -57,9 +66,9 @@ export default function Graph() {
 
     return (
         <section className="rounded-base border-2 border-border bg-card p-6 shadow-shadow">
-            <h2 className="text-xl font-heading">graph</h2>
+            <h2 className="text-xl font-heading">Graph</h2>
             <p className="mt-2 text-sm text-muted-foreground">
-                Instruction extension network built from the graph dataset.
+                Extensions having instructions in common!
             </p>
             <div
                 ref={containerRef}

@@ -10,6 +10,10 @@ interface AST {
     extensions: Set<string>;
 }
 
+/*
+ * Parses the instr_dict for finding all the extensions along with examples. 
+   It also finds the instructions that are used in more than one extension! 
+ */
 export function parse_isa(instruction_set: Record<string, Instruction>): AST {
     const instructions = Object.keys(instruction_set);
 
@@ -48,6 +52,9 @@ export function parse_isa(instruction_set: Record<string, Instruction>): AST {
     };
 }
 
+/**
+ * Terminal display function of the ouput
+ */
 function display({ extension_map, instructions }: AST) {
     for (let [ext, instructions] of extension_map.entries()) {
         console.log(
@@ -59,6 +66,9 @@ function display({ extension_map, instructions }: AST) {
     }
 }
 
+/*
+  Write the output to JSON files. Those files are given to the frontend for visualization
+ */
 export async function log({ extension_map, instructions }: AST) {
     const ext_map_arr = [];
     const multiple_ext_arr = [];
