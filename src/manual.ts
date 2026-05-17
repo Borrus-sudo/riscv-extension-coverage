@@ -1,5 +1,5 @@
 /*
-  Simply heuristic for finding extensions inside the riscv-spec.html. 
+  Simple regex based heuristic for finding extensions inside the riscv-spec.html. 
   We use simple regex to achieve the same. riscv-spec.html is compiled from https://github.com/riscv/riscv-isa-manual so that searching
   becomes easier and efficient
  */
